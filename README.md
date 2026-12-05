@@ -20,7 +20,6 @@ The model learns a linear relationship from the given dataset and uses it to pre
 - Jupyter Notebook
 - Pandas
 - NumPy
-- Matplotlib
 - Scikit-learn
 
 ## Algorithm
